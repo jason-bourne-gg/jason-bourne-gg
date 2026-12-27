@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Aniket Ravindra Charjan — AI Platforms Engineer at BrowserStack" width="100%"/>
+  <img src="assets/hero.svg" alt="Aniket Ravindra Charjan — Senior Member of Technical Staff at HarkX" width="100%"/>
 </p>
 
 <p align="center">
@@ -102,11 +102,11 @@ RAG over your own documents: pgvector similarity search, chunk re-ranking, and a
 
 ## 💼 What I do all day
 
-At **BrowserStack** I work on Low Code Automation — the platform where an AI agent authors, runs and repairs browser tests without anyone writing code. Mostly **agentic test authoring**, **self-healing replay**, and the **accuracy/cost telemetry** that keeps a fleet of LLM-driven runs honest.
+At **HarkX** I build the **security data lake** behind an AI SOC — log collection, normalization, detections, and keeping billions of events quick to query. I'm also working on autonomous **threat exposure management (CTEM)**, designed to judge the real risk a threat poses to an organization and respond to it.
 
-Distributed systems, Node and Rails services, an Electron desktop app, Kafka pipelines — and a lot of time spent asking *"why did the agent do that?"*
+Before this, at **BrowserStack**, I worked on Low Code Automation — the platform where an AI agent authors, runs and repairs browser tests without anyone writing code — and still spend a lot of time asking *"why did the agent do that?"*
 
-> 💡 Work commits land under **[@aniket-charjan](https://github.com/aniket-charjan)**. This account is where the side projects live.
+> 💡 Work commits live on a separate account. This one is where the side projects live.
 
 ---
 
@@ -114,14 +114,15 @@ Distributed systems, Node and Rails services, an Electron desktop app, Kafka pip
 
 | | Role | When |
 | --- | --- | --- |
-| **[BrowserStack](https://github.com/browserstack)** | SWE — AI Products | Feb 2025 — present |
-| **[Sigmoid Analytics](https://github.com/sigmoidanalytics)** | SDE-1 — Backend | Jan 2024 — Jan 2025 |
+| **HarkX** | Senior Member of Technical Staff | Sep 2026 — present |
+| **[BrowserStack](https://github.com/browserstack)** | SWE — AI Products | Feb 2025 — Sep 2026 |
+| **[Sigmoid Analytics](https://github.com/sigmoidanalytics)** | SDE-1 — Backend | Jan 2024 — Feb 2025 |
 | **[Sigmoid Analytics](https://github.com/sigmoidanalytics)** | ASDE — Backend | Jul 2022 — Dec 2023 |
 | **IIT Bhubaneswar** | Integrated Masters, CGPA 8.60 | 2017 — 2022 |
 
 Before BrowserStack I built backend platforms at **Sigmoid Analytics** for some of the
 world's largest CPG companies — a budgeting and auditing platform spanning 22 countries,
-and the performance-marketing system behind [Advertising-Tool-Backend](https://github.com/jason-bourne-gg/Advertising-Tool-Backend).
+and a performance-marketing system for Amazon Ads.
 
 ---
 
